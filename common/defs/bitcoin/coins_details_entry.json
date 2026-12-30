@@ -1,0 +1,24 @@
+{
+  "coin:JUMP": {
+    "key": "coin:JUMP",
+    "name": "Jumpcoin",
+    "shortcut": "JUMP",
+    "type": "coin",
+    "wallet": {
+      "Jumpcoin Web Wallet": "https://wallet.jumpcoin.net/"
+    },
+    "support": {
+      "connect": true,
+      "suite": false,
+      "webwallet": false,
+      "trezor1": "yes",
+      "trezor2": "yes",
+      "safe3": "yes",
+      "safe5": "yes"
+    },
+    "links": {
+      "Homepage": "https://jumpcoin.net/",
+      "Explorer": "https://explorer.jumpcoin.net/"
+    }
+  }
+}
